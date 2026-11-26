@@ -42,6 +42,6 @@ def send_message(text):
 
 if __name__ == '__main__':
 
-    message = "pene"
+    message = "hi"
 
     send_message(message)
